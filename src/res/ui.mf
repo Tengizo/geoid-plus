@@ -1,0 +1,16 @@
+Bundle-ManifestVersion: 2
+Bundle-Name: geoidplus-ui
+Bundle-SymbolicName: geoidplus-ui
+Bundle-Version: 1.0.0
+Bundle-Activator: app.geoidplus.ui.Activator
+Import-Package: org.osgi.framework,org.slf4j,
+ ge.id.card.driver.api,ge.id.card.driver.api.helper,
+ ge.id.card.plugin,ge.id.card.plugin.helper,ge.id.card.card_tool,
+ ge.id.card.signer,ge.id.card.visual_signer,ge.id.card.sign.web_signer,
+ ge.id.card.sign.web_signer.helper,ge.id.signature.cmssigner,
+ ge.id.signature.cmssigner.helper,javafx.animation,javafx.application,
+ javafx.beans,javafx.beans.binding,javafx.beans.property,javafx.beans.value,
+ javafx.collections,javafx.event,javafx.geometry,javafx.scene,
+ javafx.scene.control,javafx.scene.input,javafx.scene.layout,
+ javafx.scene.paint,javafx.stage,javafx.util
+DynamicImport-Package: javafx.*
