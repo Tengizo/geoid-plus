@@ -21,4 +21,4 @@ swift src/res/icon.swift "$W/icon.iconset"; iconutil -c icns "$W/icon.iconset" -
 cp src/res/Info.plist src/res/log4j2.properties "$P/"
 rm -f build/geoid-plus-parts.zip; (cd "$P" && zip -qX ../geoid-plus-parts.zip ./*)
 
-ORIG="$ORIG" PARTS="$PWD/$P" DEST="${DEST:-$PWD/build/GeoID Plus.app}" NO_LINK=1 ./install.sh
+ORIG="$ORIG" PARTS="$PWD/$P" DEST="${DEST:-$PWD/build/GeoID Plus.app}" NO_LINK=1 NO_OPEN=1 ./install.sh

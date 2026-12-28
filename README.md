@@ -24,19 +24,19 @@ PDF-ის ხელმოწერა, my.gov.ge-ზე შესვლა დ�
 
 ## დაყენება
 
-1. დააყენე ოფიციალური **Georgian ID Card**: [id.ge/download](https://id.ge/download/). GeoID Plus მის მოდულებს იყენებს.
-2. გახსენი Terminal და გაუშვი:
+გახსენი **Terminal** (⌘ + Space, აკრიფე `Terminal`, Enter), ჩასვი ეს ხაზი და დააჭირე Enter:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Tengizo/geoid-plus/main/install.sh | bash
 ```
 
-ინსტალატორი აპს შენს Mac-ზე აწყობს, `/Applications`-ში დებს და **my.gov.ge-ს ბმულებს მასზე გადართავს**. სხვა არაფრის დაყენება არ
-გჭირდება. სანამ გაუშვებ, შეგიძლია [install.sh](install.sh) წაიკითხო.
+სულ ეს არის. აპი თვითონ გაიხსნება და my.gov.ge-ს ბმულებიც მასზე იქნება მიბმული. **ოფიციალური აპის დაყენება არ გჭირდება:** თუ ის Mac-ზე
+არ არის, ინსტალატორი საჭირო ფაილებს (დაახლოებით 230 MB) პირდაპირ id.ge-დან წერს და PSDA-ს ხელმოწერას ამოწმებს. სანამ გაუშვებ,
+შეგიძლია [install.sh](install.sh) წაიკითხო.
 
-ოფიციალური აპი არ წაშალო. მისი განახლების შემდეგ იგივე ბრძანება თავიდან გაუშვი.
-
-**წაშლა:** `/Applications/GeoID Plus.app` ნაგავში გადაიტანე, my.gov.ge ისევ ოფიციალურ აპს გახსნის.
+- **განახლება:** დახურე აპი და იგივე ხაზი თავიდან გაუშვი.
+- **წაშლა:** `GeoID Plus` Applications-იდან ნაგავში გადაიტანე. თუ ოფიციალური აპიც გიყენია, my.gov.ge ისევ მას გახსნის.
+- **რატომ Terminal?** ორჯერ დაკლიკებით დასაყენებელ აპს Apple-ის ფასიანი სერტიფიკატი სჭირდება, რომელიც პროექტს ჯერ არ აქვს.
 
 ## რომელი PIN სად
 
@@ -53,7 +53,7 @@ curl -fsSL https://raw.githubusercontent.com/Tengizo/geoid-plus/main/install.sh 
 - ბარათს, PIN-სა და ხელმოწერას PSDA-ს **უცვლელი** მოდულები ამუშავებს. GeoID Plus ცვლის გამშვებსა და ფანჯრებს.
 - PIN-ს აპი არ ინახავს და არსად აგზავნის. ბარათის მონაცემები მხოლოდ მეხსიერებაშია და ბარათის ამოღებისას ქრება.
 - my.gov.ge-ს ფანჯარაში ყოველთვის წერია, რომელი საიტი ითხოვს. სხვა მისამართი თუ დაინახე, გააუქმე.
-- ამ რეპოზიტორიაში PSDA-ს ფაილები **არ არის**: ინსტალატორი მათ შენს Mac-ზე დაყენებული ოფიციალური აპიდან იღებს.
+- ამ რეპოზიტორიაში PSDA-ს ფაილები **არ არის**: ინსტალატორი მათ შენს Mac-ზე დაყენებული ოფიციალური აპიდან ან პირდაპირ id.ge-დან იღებს.
 
 ## რა არის შემოწმებული
 
@@ -82,6 +82,6 @@ PIN და გაუქმება. ნამდვილ ბარათზე
 GeoID Plus replaces the launcher and the windows of Georgia's official ID card app on macOS. It fixes the "can't run two
 copies" error that breaks my.gov.ge sign-in while the app is open, shows remaining PIN tries before you type, and makes
 PDF signing drag and drop. Card access, PIN handling and signatures still go through the official, unmodified modules,
-which are **not** included here: the installer takes them from the official app on your own Mac. Install the official app
-first, then run the command above; it also makes GeoID Plus the handler for my.gov.ge links. Early version: signing and
+which are **not** included here: the installer takes them from the official app on your Mac or, if there is none, downloads it
+from id.ge and checks PSDA's code signature. Run the command above; it also makes GeoID Plus the handler for my.gov.ge links. Early version: signing and
 sign-in with a real PIN are not confirmed yet. Not affiliated with PSDA. MIT licensed (our code only).
